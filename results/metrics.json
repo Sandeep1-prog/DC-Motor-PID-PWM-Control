@@ -1,0 +1,85 @@
+{
+  "motor_params": {
+    "v_dc": 24.0,
+    "r_a": 1.0,
+    "l_a": 0.005,
+    "k_t": 0.1,
+    "k_b": 0.1,
+    "j": 0.002,
+    "b": 0.001
+  },
+  "pid_gains": {
+    "kp": 0.45,
+    "ki": 2.8,
+    "kd": 0.012,
+    "tau_d": 0.008,
+    "u_min": 0.0,
+    "u_max": 24.0
+  },
+  "open_loop_poles": [
+    -194.855,
+    -5.645
+  ],
+  "frequency_margins": {
+    "gain_crossover_rad_s": 28.394,
+    "phase_margin_deg": 116.24,
+    "phase_crossover_rad_s": Infinity,
+    "gain_margin_db": Infinity
+  },
+  "pwm_steady_state_ripple": {
+    "current_ripple_pp_a": 0.1282,
+    "speed_ripple_pp_rpm": 0.0718
+  },
+  "step_metrics": {
+    "Open-Loop": {
+      "rise_time_s": 0.3892,
+      "settling_time_s": 0.6982,
+      "overshoot_pct": 0.0,
+      "pre_load_ss_error_pct": 0.0024,
+      "peak_start_current_a": 16.075,
+      "load_speed_dip_rpm": 434.05,
+      "post_load_recovery_s": NaN,
+      "post_load_ss_error_pct": 28.9363
+    },
+    "P-Only": {
+      "rise_time_s": NaN,
+      "settling_time_s": NaN,
+      "overshoot_pct": 0.0,
+      "pre_load_ss_error_pct": 23.913,
+      "peak_start_current_a": 22.328,
+      "load_speed_dip_rpm": 462.49,
+      "post_load_recovery_s": NaN,
+      "post_load_ss_error_pct": 30.8328
+    },
+    "PI": {
+      "rise_time_s": 0.243,
+      "settling_time_s": 0.4934,
+      "overshoot_pct": 0.0,
+      "pre_load_ss_error_pct": 0.0002,
+      "peak_start_current_a": 22.328,
+      "load_speed_dip_rpm": 81.83,
+      "post_load_recovery_s": 0.2982,
+      "post_load_ss_error_pct": 0.0001
+    },
+    "PID": {
+      "rise_time_s": 0.2082,
+      "settling_time_s": 0.3342,
+      "overshoot_pct": 0.352,
+      "pre_load_ss_error_pct": 0.0,
+      "peak_start_current_a": 22.328,
+      "load_speed_dip_rpm": 61.42,
+      "post_load_recovery_s": 0.2806,
+      "post_load_ss_error_pct": 0.0
+    },
+    "PID + 5 kHz PWM": {
+      "rise_time_s": 0.2078,
+      "settling_time_s": 0.3338,
+      "overshoot_pct": 0.404,
+      "pre_load_ss_error_pct": 0.0004,
+      "peak_start_current_a": 22.328,
+      "load_speed_dip_rpm": 60.88,
+      "post_load_recovery_s": 0.282,
+      "post_load_ss_error_pct": 0.0285
+    }
+  }
+}
